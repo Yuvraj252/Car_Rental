@@ -1,0 +1,9 @@
+node_modules
+
+# MONGODB_URI='mongodb+srv://rentals:randu1234@cluster1.hzgdvll.mongodb.net'  // this is for env
+
+# JWT_SECRET=secret@2025
+
+# IMAGEKIT_PUBLIC_KEY='public_yoNxPWWvkjdBR9thpWqKMfX62MU='
+# IMAGEKIT_PRIVATE_KEY='private_fylRxSp+fL+TCtF3vPCSkTGbmZo='
+# IMAGEKIT_URL_ENDPOINT='https://ik.imagekit.io/gkpbbfyi7t'
